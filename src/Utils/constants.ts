@@ -1529,7 +1529,7 @@ export const BestiaryMobs: BestiaryMobsData = {
         bracket: 2
       },
       { name: '§aFlint Skeleton', cap: 1000, mobs: ['respawning_skeleton_2'], bracket: 4 },
-      { name: '§aRain Slime', cap: 1000, mobs: ['random_slime_8', 'random_slime_20'], bracket: 4 },
+      { name: '§aRain Slime', cap: 1000, mobs: ['random_slime_8', 'random_slime_20', 'slimey_slime_50'], bracket: 4 },
       {
         name: '§aSilverfish',
         cap: 10000,
@@ -1608,7 +1608,12 @@ export const BestiaryMobs: BestiaryMobsData = {
       { name: '§aSeer', cap: 3000, mobs: ['watcher_55'], bracket: 7 },
       { name: '§aVoidling Extremist', cap: 1000, mobs: ['voidling_extremist_100'], bracket: 4 },
       { name: '§aVoidling Fanatic', cap: 10000, mobs: ['voidling_fanatic_85'], bracket: 5 },
-      { name: '§aZealot', cap: 10000, mobs: ['zealot_bruiser_100', 'zealot_enderman_55'], bracket: 5 }
+      {
+        name: '§aZealot',
+        cap: 10000,
+        mobs: ['zealot_bruiser_100', 'zealot_enderman_55', 'zealot_special_enderman_55'],
+        bracket: 5
+      }
     ]
   },
   crimson_isle: {
@@ -1728,7 +1733,7 @@ export const BestiaryMobs: BestiaryMobsData = {
   the_park: {
     name: 'The Park',
     mobs: [
-      { name: '§bHowling Spirit', cap: 4000, mobs: ['howling_spirit_35'], bracket: 3 },
+      { name: '§bHowling Spirit', cap: 4000, mobs: ['howling_spirit_35', 'wild_spirit_40'], bracket: 3 },
       { name: '§bPack Spirit', cap: 4000, mobs: ['pack_spirit_30'], bracket: 3 },
       { name: '§bSoul of the Alpha', cap: 1000, mobs: ['soul_of_the_alpha_55'], bracket: 4 }
     ]
@@ -1759,7 +1764,7 @@ export const BestiaryMobs: BestiaryMobsData = {
       { name: '§aPhanflare', cap: 125, mobs: ['phanflare_10'], bracket: 'hunting_1' },
       { name: '§aPhanpyre', cap: 125, mobs: ['phanpyre_10'], bracket: 'hunting_1' },
       { name: '§aSalmon', cap: 100, mobs: ['salmon_2'], bracket: 'hunting_2' },
-      { name: '§aShellwise', cap: 50, mobs: ['shellwise_10'], bracket: 'hunting_4' },
+      { name: '§aShellwise', cap: 50, mobs: ['shellwise_10', 'shellwise_12', 'shellwise_14'], bracket: 'hunting_4' },
       { name: '§aSpike', cap: 25, mobs: ['spike_pufferfish_5'], bracket: 'hunting_5' },
       { name: '§aStag Beetle', cap: 100, mobs: ['stag_beetle_29'], bracket: 'hunting_2' },
       { name: '§aStridersurfer', cap: 750, mobs: ['strider_20', 'strider_21'], bracket: 6 },
@@ -1768,6 +1773,8 @@ export const BestiaryMobs: BestiaryMobsData = {
       { name: '§aTidetot', cap: 50, mobs: ['tidetot_10', 'seacurse_15', 'hydrospear_25'], bracket: 'hunting_4' },
       { name: '§aVerdant', cap: 125, mobs: ['verdant_2'], bracket: 'hunting_1' },
       { name: '§aWetwing', cap: 1000, mobs: ['wetwing_chicken', 'wetwing_chicken_18'], bracket: 4 },
+      { name: '§aPoochtergeist', cap: 1000, mobs: ['poochtergeist_160'], bracket: 4 },
+      { name: '§aRestless Spirit', cap: 4000, mobs: ['restless_spirit_120'], bracket: 3 },
       { name: '§aWoodlouse', cap: 75, mobs: ['woodlouse_1'], bracket: 'hunting_3' }
     ]
   },
@@ -2583,14 +2590,19 @@ export const BestiaryMobs: BestiaryMobsData = {
   mythological_creatures: {
     name: 'Mythological Creatures',
     mobs: [
-      { name: '§aCretan Bull', cap: 1000, mobs: ['cretan_bull_150', 'cretan_bull_250'], bracket: 5 },
+      {
+        name: '§aCretan Bull',
+        cap: 1000,
+        mobs: ['cretan_bull_40', 'cretan_bull_70', 'cretan_bull_150', 'cretan_bull_250'],
+        bracket: 5
+      },
       {
         name: '§aGaia Construct',
         cap: 750,
-        mobs: ['gaia_construct_140', 'gaia_construct_260', 'gaia_construct_325'],
+        mobs: ['gaia_construct_85', 'gaia_construct_140', 'gaia_construct_260', 'gaia_construct_325'],
         bracket: 6
       },
-      { name: '§aHarpy', cap: 750, mobs: ['harpy_175', 'harpy_325'], bracket: 6 },
+      { name: '§aHarpy', cap: 750, mobs: ['harpy_85', 'harpy_110', 'harpy_175', 'harpy_325'], bracket: 6 },
       { name: '§aKing Minos', cap: 50, mobs: ['king_minos_1750'], bracket: 8 },
       { name: '§aManticore', cap: 50, mobs: ['manticore_1750'], bracket: 8 },
       {
@@ -2602,7 +2614,7 @@ export const BestiaryMobs: BestiaryMobsData = {
       {
         name: '§aMinos Hunter',
         cap: 1000,
-        mobs: ['minos_hunter_125', 'minos_hunter_15', 'minos_hunter_60', 'minos_hunter_200'],
+        mobs: ['minos_hunter_125', 'minos_hunter_15', 'minos_hunter_25', 'minos_hunter_60', 'minos_hunter_200'],
         bracket: 5
       },
       { name: '§aMinos Inquisitor', cap: 500, mobs: ['minos_inquisitor_750', 'minos_inquisitor_1250'], bracket: 7 },
@@ -2610,11 +2622,23 @@ export const BestiaryMobs: BestiaryMobsData = {
       {
         name: '§aSiamese Lynx',
         cap: 1000,
-        mobs: ['siamese_lynx_25', 'siamese_lynx_85', 'siamese_lynx_155', 'siamese_lynx_200'],
+        mobs: [
+          'siamese_lynx_15',
+          'siamese_lynx_25',
+          'siamese_lynx_55',
+          'siamese_lynx_85',
+          'siamese_lynx_155',
+          'siamese_lynx_200'
+        ],
         bracket: 5
       },
       { name: '§aSphinx', cap: 500, mobs: ['sphinx_750', 'sphinx_1250'], bracket: 7 },
-      { name: '§aStranded Nymph', cap: 1000, mobs: ['stranded_nymph_150', 'stranded_nymph_250'], bracket: 5 }
+      {
+        name: '§aStranded Nymph',
+        cap: 1000,
+        mobs: ['stranded_nymph_40', 'stranded_nymph_70', 'stranded_nymph_150', 'stranded_nymph_250'],
+        bracket: 5
+      }
     ]
   },
   jerry: {
@@ -2762,11 +2786,11 @@ export const BestiaryMobs: BestiaryMobsData = {
     mobs: [
       { name: '§aAtoll Croaker', cap: 1000, mobs: ['atoll_croaker_45'], bracket: 4 },
       { name: '§aDrowned Captain', cap: 500, mobs: ['drowned_captain_74'], bracket: 7 },
-      { name: '§aFlipflopper', cap: 100, mobs: ['flip_flopper_10'], bracket: 7 },
+      { name: '§aFlipflopper', cap: 100, mobs: ['flip_flopper_10'], bracket: 'hunting_2' },
       { name: '§aFrog Prince', cap: 50, mobs: ['frog_prince_132'], bracket: 8 },
-      { name: '§aLotum', cap: 100, mobs: ['lotus_jumping_frog_5'], bracket: 7 },
+      { name: '§aLotum', cap: 100, mobs: ['lotus_jumping_frog_5'], bracket: 'hunting_2' },
       { name: '§aLotus Guardian', cap: 1000, mobs: ['lotus_guardian_55'], bracket: 4 },
-      { name: '§aLotusfish', cap: 25, mobs: ['lotus_fish_1'], bracket: 'hunting_5' },
+      { name: '§aLotusfish', cap: 125, mobs: ['lotus_fish_1'], bracket: 'hunting_1' },
       { name: '§aPuddle Jumper', cap: 250, mobs: ['puddle_jumper_85'], bracket: 6 },
       { name: '§aSeashine', cap: 50, mobs: ['sea_shine_12'], bracket: 2 },
       { name: '§aTewtil', cap: 50, mobs: ['tewtil_10'], bracket: 2 },
